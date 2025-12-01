@@ -3,7 +3,7 @@ package org.example;
 import java.sql.*;
 
 public class Createtable {
-    public static void main(String[] args) {
+    public void main(String[] args) {
         String url = "jdbc:postgresql://localhost:5432/testbd";
         String user = "postgres";
         String password = "lahatranomena!!!";
